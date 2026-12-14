@@ -1,0 +1,16 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      python: 3.11
+  build:
+    commands:
+      - python -m compileall app
+      - test -f wsgi.py
+      - test -f requirements.txt
+      - test -f appspec.yml
+      - test -d scripts
+artifacts:
+  files:
+    - '**/*'
+  discard-paths: no
