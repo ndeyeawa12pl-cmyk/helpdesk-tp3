@@ -5,7 +5,7 @@ import psycopg2
 from flask import Flask, jsonify, redirect, render_template_string, request
 
 # Texte a modifier pour l'atelier 7 (deploiement automatique)
-VERSION = "Version 1"
+VERSION = "Version 2"
 
 PAGE = """<!doctype html>
 <html lang="fr">
